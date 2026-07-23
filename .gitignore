@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+output/paper_*
+output/reports/
+output/backtest_results*.csv
+output/final_report.png
+output/v5.*.png
+output/deep_analysis/
+output/walkforward_results.csv
+output/*.xlsx
+output/项目终局总结.md
+.DS_Store
